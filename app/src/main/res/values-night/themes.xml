@@ -1,0 +1,24 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme for Night mode. -->
+    <style name="Theme.AmusementCardReader" parent="Theme.Material3.Dark.NoActionBar">
+        <!-- Primary brand color. -->
+        <item name="colorPrimary">@color/purple_200</item>
+        <item name="colorOnPrimary">@color/black</item>
+        <!-- Secondary brand color. -->
+        <item name="colorSecondary">@color/teal_200</item>
+        <item name="colorOnSecondary">@color/black</item>
+
+        <!-- Status bar color. -->
+        <item name="android:statusBarColor">?attr/colorPrimaryVariant</item> <!-- Adjust if needed for dark theme -->
+
+        <!-- Page background color for dark theme -->
+        <item name="android:windowBackground">@color/page_background_dark</item>
+        <item name="android:colorBackground">@color/page_background_dark</item>
+
+        <!-- Default surface color for components like CardView in dark theme -->
+        <item name="colorSurface">@color/card_surface_dark</item>
+        <item name="colorOnSurface">@color/white</item> <!-- Text color on dark surfaces -->
+
+        <!-- Customize your theme here. -->
+    </style>
+</resources>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Spice2X Server IP Address:"
+        android:textAppearance="?attr/textAppearanceSubtitle1"
+        android:layout_marginBottom="4dp"/>
+
+    <EditText
+        android:id="@+id/spiceHostEditText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="e.g., 192.168.1.100"
+        android:inputType="textUri"
+        android:autofillHints="ipAddress"
+        android:layout_marginBottom="16dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Spice2X Server Port:"
+        android:textAppearance="?attr/textAppearanceSubtitle1"
+        android:layout_marginBottom="4dp"/>
+
+    <EditText
+        android:id="@+id/spicePortEditText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="e.g., 7777"
+        android:inputType="number"
+        android:maxLength="5" />
+
+</LinearLayout>

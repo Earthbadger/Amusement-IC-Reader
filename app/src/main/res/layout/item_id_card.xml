@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    app:cardCornerRadius="8dp"
+    app:cardElevation="4dp"
+    app:cardUseCompatPadding="true"
+    android:layout_marginBottom="8dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="16dp"
+        android:gravity="center_vertical">
+
+        <!-- Ensure this ImageView has no inline comments within its attributes -->
+        <ImageView
+            android:id="@+id/itemIconImageView"
+            android:layout_width="64dp"
+            android:layout_height="64dp"
+            android:layout_marginEnd="12dp"
+            android:scaleType="fitCenter"
+            android:contentDescription="Item Type Icon"
+            tools:srcCompat="@drawable/ic_amusement_ic_logo" /> <!-- Ensure ic_amusement_ic_logo.xml exists -->
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/cardInfoTypeTextView"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                tools:text="ID Type / Card Brand"
+                android:textAppearance="?attr/textAppearanceHeadline6"
+                android:layout_marginBottom="2dp"/>
+
+            <TextView
+                android:id="@+id/cardInfoValueTextView"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                tools:text="ID Value / Card Info"
+                android:fontFamily="monospace"
+                android:textAppearance="?attr/textAppearanceBody1"
+                android:textColor="?android:attr/textColorSecondary"/>
+        </LinearLayout>
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>
